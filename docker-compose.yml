@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: settleguard-db
+    environment:
+      POSTGRES_DB: settleguard
+      POSTGRES_USER: sg_user
+      POSTGRES_PASSWORD: sg_password
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sg_user -d settleguard"]
+      interval: 5s
+      timeout: 5s
+      retries: 5

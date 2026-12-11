@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: settleguard
+  datasource:
+    url: jdbc:postgresql://localhost:5432/settleguard
+    username: sg_user
+    password: sg_password
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
