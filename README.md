@@ -1,4 +1,5 @@
 # SettleGuard
+![SettleGuard Dashboard](settleguardsh.png)
 
 Transactional transfer and double-entry ledger engine built with Java 21, Spring Boot 3, and PostgreSQL. Includes an embedded settlement operations console at `http://localhost:8080` to test network retry deduplication and inspect ledger postings visually.
 
